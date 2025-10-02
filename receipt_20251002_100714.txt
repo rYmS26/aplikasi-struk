@@ -1,0 +1,19 @@
+              royhan besi               
+                 ciamis                 
+                 081111                 
+-
+Tanggal: 2025-10-02 10:07:14
+-
+Item                  Qty   Harga   Total
+----------------------------------------
+batu                   20Rp 1.000Rp 20.000
+besi                   10Rp 10.000Rp 100.000
+bata                 1000  Rp 900Rp 900.000
+kosong                100  Rp 100Rp 10.000
+----------------------------------------
+                      SubtotalRp 1.030.000
+                         TOTALRp 1.030.000
+----------------------------------------
+terima kasih
+
+Terima kasih atas kunjungan Anda!
